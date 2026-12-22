@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.36.1](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.36.0...v2.36.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **media:** recover Bluetooth headsets that switch profile around calls ([#3371](https://github.com/IsmaelMartinez/teams-for-linux/issues/3371)) ([84a25bf](https://github.com/IsmaelMartinez/teams-for-linux/commit/84a25bf8bc75ad6e7c840bb350e47020da80e337))
+* **notifications:** restore Teams when clicking a custom notification ([#3390](https://github.com/IsmaelMartinez/teams-for-linux/issues/3390)) ([169195e](https://github.com/IsmaelMartinez/teams-for-linux/commit/169195e555875a25a6a4d182f8eb0f24e5b44ae2))
+* remove obsolete Wayland screen capture flag ([#3350](https://github.com/IsmaelMartinez/teams-for-linux/issues/3350)) ([f06fd09](https://github.com/IsmaelMartinez/teams-for-linux/commit/f06fd0927b63402725d6edf11d6a0eb787ab41e0))
+
+
+### Documentation
+
+* **idle:** correct the forceState note about setAwayOnIdle ([#3396](https://github.com/IsmaelMartinez/teams-for-linux/issues/3396)) ([e01498e](https://github.com/IsmaelMartinez/teams-for-linux/commit/e01498e75c1659aaa8e8f5cea7f8c0bb18d90fb0))
+* **screen-sharing:** correct when Wayland skips the in-app picker ([#3397](https://github.com/IsmaelMartinez/teams-for-linux/issues/3397)) ([3cd8376](https://github.com/IsmaelMartinez/teams-for-linux/commit/3cd8376f9f45c31010153d7306f83d327429e26c))
+
+
+### Maintenance
+
+* **deps-dev:** bump typescript ([#3395](https://github.com/IsmaelMartinez/teams-for-linux/issues/3395)) ([7f5f81b](https://github.com/IsmaelMartinez/teams-for-linux/commit/7f5f81b032fac4fed732c1314358ee48ded4bd51))
+* **deps:** bump the minor-and-patch group with 4 updates ([#3394](https://github.com/IsmaelMartinez/teams-for-linux/issues/3394)) ([89ca4f4](https://github.com/IsmaelMartinez/teams-for-linux/commit/89ca4f4f4b3e88170f3784391f3833f35f9b02d0))
+
 ## [2.36.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.35.1...v2.36.0) (2026-12-20)
 
 
