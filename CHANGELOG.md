@@ -21,6 +21,10 @@
 * **deps-dev:** bump typescript ([#3395](https://github.com/IsmaelMartinez/teams-for-linux/issues/3395)) ([7f5f81b](https://github.com/IsmaelMartinez/teams-for-linux/commit/7f5f81b032fac4fed732c1314358ee48ded4bd51))
 * **deps:** bump the minor-and-patch group with 4 updates ([#3394](https://github.com/IsmaelMartinez/teams-for-linux/issues/3394)) ([89ca4f4](https://github.com/IsmaelMartinez/teams-for-linux/commit/89ca4f4f4b3e88170f3784391f3833f35f9b02d0))
 
+### Thanks
+
+Big thanks to @app/dependabot, @betrion, @nitin88, @Prachi-Sharnagat for contributing to this release.
+
 ## [2.36.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.35.1...v2.36.0) (2026-12-20)
 
 

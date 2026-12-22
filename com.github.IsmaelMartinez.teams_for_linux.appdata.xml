@@ -14,6 +14,19 @@
   <url type="bugtracker">https://github.com/IsmaelMartinez/teams-for-linux/issues</url>
   <launchable type="desktop-id">com.github.IsmaelMartinez.teams_for_linux.desktop</launchable>
   <releases>
+    <release version="2.36.1" date="2026-12-22">
+      <description>
+        <ul>
+          <li>media: recover Bluetooth headsets that switch profile around calls (#3371)</li>
+          <li>notifications: restore Teams when clicking a custom notification (#3390)</li>
+          <li>remove obsolete Wayland screen capture flag (#3350)</li>
+          <li>idle: correct the forceState note about setAwayOnIdle (#3396)</li>
+          <li>screen-sharing: correct when Wayland skips the in-app picker (#3397)</li>
+          <li>deps-dev: bump typescript (#3395)</li>
+          <li>deps: bump the minor-and-patch group with 4 updates (#3394)</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.36.0" date="2026-12-20">
       <description>
         <ul>
